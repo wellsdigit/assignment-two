@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Meet Godwin</title>
+  </head>
+  <body>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="table.html">Courses</a></li>
+      <li><a href="media.html">Meet Me(Media)</a></li>
+    </ul>
+    <br />
+    <h1>Meet Godwin Salami</h1>
+
+    <p>
+      Here’s a powerful message about who I am, using various media elements in
+      HTML.
+    </p>
+
+    <h2>Responsive Picture of Me</h2>
+    <picture>
+      <source
+        media="(min-width: 1024px)"
+        srcset="assets/images/godwin-desktop.jpg"
+      />
+      <source
+        media="(min-width: 768px)"
+        srcset="assets/images/godwin-tablet.jpg"
+      />
+      <source
+        media="(max-width: 767px)"
+        srcset="/assets/images/godwin-mobile.jpg"
+      />
+      <img
+        src="assets/images/godwin-default.jpg"
+        alt="Godwin Salami smiling at the camera"
+      />
+    </picture>
+
+    <h2>Audio Message</h2>
+    <audio controls>
+      <source src="assets/audio/introduction.mp3" type="audio/mpeg" />
+    </audio>
+
+    <h2>Video Message</h2>
+    <video width="70%" controls>
+      <source src="assets/videos/godwin-message.mp4" type="video/mp4" />
+    </video>
+  </body>
+</html>
